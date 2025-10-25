@@ -1,47 +1,23 @@
-/* navigacni panel */
+/* General styles */
+body {
+    padding-top: 80px; /* Adjusted for fixed navbar */
+}
+
+/* Navigation panel */
 .navbar {
     background-color: #343a40;
     height: 80px;
-    margin: 0;
-    padding: 0;
-    max-width: 100%;
-    position: fixed;
-    top: 0;
-    right: 0;
-    left: 0;
-    z-index: 1030;
-    /*display: flex;
-    align-items: center;*/
 }
 
-/* vycentrovani  */
-.container {
-    max-width: 100%;
-    padding: 0;
-}
-
-/* logo */
-.navbar-logo {
-    position: absolute;
-    top: 15px;
-    left: 280px;
-}
-
-/* prvky menu */
-.navbar-nav {
-    display: flex;
-    align-items: center;
-    margin-left: 755px;
-    margin-top: 26px;
-    text-decoration: none;
-    list-style: none;
+.navbar-brand img {
+    height: 50px;
 }
 
 .nav-link {
     color: #909090;
-    margin: 0 10px; /* odstupy mezi prvky */
-    text-decoration: none; /* bez podrzeni */
-    font-family: 'Roboto',sans-serif;
+    margin: 0 10px;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
     font-weight: 500;
     font-size: 1.3em;
     text-transform: uppercase;
@@ -50,254 +26,70 @@
 .nav-link:hover,
 .nav-link:focus {
     text-decoration: none;
-    color: #D3D3D3; /* barva pri najeti mysi */
+    color: #D3D3D3;
 }
 
-/* pro vlajky */
+/* Flags */
 .nav-item img {
-    margin-left: 5px; /* odstup*/
+    margin-left: 5px;
 }
 
-
-
-/* karusel */
+/* Carousel */
 .carousel {
-    position: relative;
-    background-color: transparent; /* barva na pruhlednou */
-    height: 300px;
-}
-
-/* prvky karuselu */
-.carousel-inner {
-    position: relative;
-    width: 100%;
-    overflow: hidden;
+    margin-bottom: 4rem;
 }
 
 .carousel-item {
-    position: relative;
-    display: none;
-    width: 100%;
-    transition: transform 0.6s ease;
-    backface-visibility: hidden;
-    perspective: 1000px;
-}
-
-.carousel-item.active, .carousel-item-next, .carousel-item-prev {
-    display: block;
-}
-
-/* text a nadpisy uvnitr karuselu */
-.carousel-caption {
-    position: absolute;
-    top: 70%;
-    transform: translateY(-50%);
-    color: #fff;
-    text-align: center;
-    font-family: 'Biryani',sans-serif;
-    font-weight: 200;
-    font-size: 2rem;
-}
-
-.carousel-caption-p {
-    margin-top: 0;
-    margin-bottom: 1rem;
-    font-size: 1.2em;
-}
-
-.carousel-caption {
-    max-width: 100%;
-    width: 100%;
-    left: 0;
-}
-
-.carousel-caption {
-    position: absolute;
-    right: 15%;
-    bottom: 20px;
-    left: 15%;
-    color: #fff;
-    text-align: center;
-}
-
-
-.white-caption {
-    color: #fff;
-    text-shadow: 0px 2px 4px #000;
-    background: rgba(33,47,31,.6);
-    margin-left: -254px;
-    margin-top: 30px;
-    margin-bottom: -50px;
-}
-
-.black-caption {
-    color: #fff;
-    text-shadow: 0px 2px 4px #000;
-    background: rgba(0,0,0,.7);
-    margin-left: -254px;
-    margin-top: 30px;
-    margin-bottom: -50px;
-}
-
-/* ovladaci tlacitka karuselu */
-.carousel-control-prev, .carousel-control-next {
-    position: absolute;
-    margin-top: 110px;
-    bottom: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 15%;
-    color: #fff;
-    text-align: center;
-}
-
-.carousel-control-prev-icon {
-    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fff' viewBox='0 0 8 8'%3E%3Cpath d='M5.25 0l-4 4 4 4 1.5-1.5-2.5-2.5 2.5-2.5-1.5-1.5z'/%3E%3C/svg%3E");
-}
-.carousel-control-prev-icon, .carousel-control-next-icon {
-    display: inline-block;
-    width: 20px;
-    height: 20px;
-    background: transparent no-repeat center center;
-    background-image: none;
-    background-size: auto;
-    background-size: 100% 100%;
-}
-
-/*  */
-/*
-.carousel-indicators {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    text-align: center;
-    list-style: none;
-}
-
-.carousel-indicators li {
-    position: relative;
-    width: 30px;
-    height: 3px;
-    margin-right: 3px;
-    margin-left: 3px;
-    text-indent: -999px;
-    background-color: rgba(255, 255, 255, 0.5);
-    margin-top: 0;
-    margin-bottom: -10px;
-}
-*/
-
-/* linii zleva a zprava */
-
-.carousel-indicators li::before,
-.carousel-indicators li::after {
-    content: "";
-    display: block;
-    height: 3px;
-    background-color: #fff; 
-    position: relative;
-    bottom: -70px; 
-    width: 100%; 
-}
-
-
-
-.carousel-item.item_1 {
-    background-image: url('../images/zamek-den.jpg');
-    background-size: cover; /* pozadi na celou plochu */
-    background-repeat: no-repeat;
-    background-position: center;
     height: 400px;
-    color: #fff;
-}
-
-.carousel-item.item_2 {
-    background-image: url('../images/zamek-noc.jpg');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    background-position-y: 20%;
-    height: 400px;
-    color: #fff;
 }
 
-
-
-
-/* kontaktni inf */
-
-.row {
-    margin-top: 150px;
-    margin-right: -15px;
-    margin-left: -15px;
+.item_1 {
+    background-image: url('../images/zamek-den.jpg');
 }
 
-.col-lg-4 h3 {
-    font-family: 'Biryani',sans-serif;
-    font-weight: 200;
-    font-size: 1.85rem;
-    margin-bottom: .5rem;
-    margin-top: 0;
-    line-height: 1.2;
-    color: inherit;
+.item_2 {
+    background-image: url('../images/zamek-noc.jpg');
 }
 
-.py-5 a {
-    font-family: 'Roboto',sans-serif;
-    color: #000;
+.carousel-caption {
+    bottom: 3rem;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 1rem;
+    border-radius: 0.5rem;
 }
 
-.py-5 a:hover,
-.py-5 a:focus {
-    text-decoration: none;
-    color: #888; 
+.carousel-caption h2 {
+    font-size: 2.5rem;
+    font-family: 'Biryani', sans-serif;
 }
 
-.col-lg-4 {
-    position: relative;
-    width: 100%;
-    padding-right: 15px;
-    padding-left: 15px;
+.carousel-caption p {
+    font-size: 1.2rem;
 }
 
+/* Contact information */
 .contact-icons {
     list-style-type: none;
-    padding-left: 1em;
-    color: #888;
-    letter-spacing: .02em;
+    padding-left: 0;
 }
 
-ul.contact-icons li::before {
-    border-radius: 100%;
-    border: solid 1px;
-    font-size: 1em;
-    height: 2.4em;
-    left: 0;
-    line-height: 2.4em;
-    position: absolute;
-    text-align: center;
-    top: -.25em;
-    width: 2.4em;
-}
-
-ul.contact-icons li {
-    min-height: 2.4em;
-    padding-left: 3.5em;
+.contact-icons li {
     margin-bottom: 1.5em;
-  }
-
-.icon {
-    text-decoration: none;
-    border-bottom: none;
+    padding-left: 3.5em;
     position: relative;
 }
 
-.icon::before {
+.contact-icons .icon::before {
     font-family: FontAwesome;
-    font-style: normal;
-    font-weight: 400;
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.5em;
+    line-height: 1.5;
 }
 
 .fa-home::before {
@@ -312,61 +104,68 @@ ul.contact-icons li {
     content: "\f0e0";
 }
 
-/*Google map*/
-
-.col-lg-8 {
-    position: relative;
-    width: 100%;
-    padding-right: 15px;
-    padding-left: 15px;
-}
-
+/* Map */
 .map {
-    position: absolute;
-    margin-left: 650px;
-    margin-top: -600px;
+    border: 0;
 }
 
-/* Pod mapou */
-
-.col-lg-12 {
-    position: absolute;
-    width: 100%;
-    min-height: 1px;
-    padding-right: 15px;
-    padding-left: 15px;
-    
-}
-
-.text-center {
-    text-align: center;
-}
-
+/* Footer */
 .footerh1 {
-    font-family: 'Biryani',sans-serif;
+    font-family: 'Biryani', sans-serif;
     font-weight: 200;
-    font-size: 1em;
-    color: inherit;
+    font-size: 1.5em;
+    margin-top: 2rem;
 }
 
 .addr {
-    padding: 0 5px;
-    font-size: .7em;
-    font-weight: 400;
-    text-align: center;
-    margin-top: 0;
-    margin-bottom: 1rem;
-    color: #212529;
+    font-size: 0.9em;
 }
 
+/* Media queries for responsiveness */
+@media (max-width: 992px) {
+    .navbar-nav {
+        text-align: center;
+    }
 
-/*.section-heading {
-    font-family: 'Biryani',sans-serif;
-    font-weight: 200;
-    font-size: 2rem;
-    margin-bottom: .5rem;
-    line-height: 1.2;
-    color: inherit;
-    margin-top: 0;
-    box-sizing: border-box;
-}*/
+    .carousel-caption h2 {
+        font-size: 2rem;
+    }
+
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+
+    .footerh1 {
+        font-size: 1.2em;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 70px;
+    }
+
+    .navbar {
+        height: 70px;
+    }
+
+    .carousel-item {
+        height: 300px;
+    }
+
+    .carousel-caption {
+        bottom: 1rem;
+    }
+
+    .carousel-caption h2 {
+        font-size: 1.5rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+
+    .contact-icons {
+        margin-top: 2rem;
+    }
+}

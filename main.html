@@ -18,10 +18,13 @@
     <body>
         <nav class="navbar navbar-expand-lg bg-dark fixed-top">
             <div class="container">
-                <a class="navbar-logo nav-link" href="main.html">
+                <a class="navbar-brand" href="main.html">
                     <img src="images/logo.png" alt="Logo zamku Vitkovice" height="50px">
                 </a>
-                <div class="collapse navbar-collapse">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
                     <ul class="navbar-nav ml-auto">
                         <li class="active nav-item">
                             <a class="nav-link" href="main.html">Home</a>
@@ -59,10 +62,10 @@
             <div id="carouselIndicators" class="carousel slide" data-ride="carousel">
                 <ol class="carousel-indicators-ol">
                     <li class="active" data-target="#carouselIndicators" data-slide-to="0">
-                        
+
                     </li>
                     <li class="" data-target="#carouselIndicators" data-slide-to="1">
-                        
+
                     </li>
                 </ol>
                 <div class="carousel-inner" role="listbox">
@@ -81,7 +84,7 @@
                         <div class="carousel-caption carousel-caption-p black-caption">
                             <h2>ZÁMEK VÍTKOVICE</h2>
                             <p>
-                                Inspirativní prostor pro Vaši akci a kreativitu 
+                                Inspirativní prostor pro Vaši akci a kreativitu
                                 <br>
                             </p>
                         </div>
@@ -106,7 +109,7 @@
                         <ul class="contact-icons">
                             <li class="icon fa-home">
                                 <!--::before-->
-                                <a style="cursor: pointer; color: #000;">
+                                <a>
                                     Výstavní 99/80, Vítkovice
                                     <br>
                                     703 00 Ostrava
@@ -114,21 +117,17 @@
                             </li>
                             <li class="icon fa-phone">
                                 <!--::before-->
-                                <a style="cursor: pointer;" href="tel:+420800331183">+420 725 725 144</a>
+                                <a href="tel:+420725725144">+420 725 725 144</a>
                             </li>
                             <li class="icon fa-envelope">
                                 <!--::before-->
-                                <a style="cursor: pointer;" href="mailto:support@vitkovice.cz">recepce@zamek-vitkovice.cz</a>
+                                <a href="mailto:recepce@zamek-vitkovice.cz">recepce@zamek-vitkovice.cz</a>
                             </li>
                         </ul>
                     </div>
 
                     <div class="col-lg-8">
-                        <div id="map" style="position: relative; overflow: hidden;">
-                            <div style="height: 100%; width: 100%; position: absolute; top: 0px; left: 0px; background-color: rgb(229, 227, 223);">
-                            </div>
-                        </div>
-                        <!--<script async="" defer="" src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDdS3JOGi7wW5hiSfJjzbyebX1pXv-MIa4&callback=initMap" type="text/javascript"></script>-->
+                        <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2574.3460643976528!2d18.269736276547736!3d49.81716063275957!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4713e35afb9d2ae5%3A0x910c4c20e7c721eb!2sV%C3%BDstavn%C3%AD%2080%2F99%2C%20703%2000%20Ostrava%203!5e0!3m2!1sru!2scz!4v1699339527446!5m2!1sru!2scz" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                 </div>
 
@@ -150,15 +149,12 @@
                 <p class="text-center text-white">
                     Copyright
                     <a href="https://vsb.cz">@</a>
-                    2023  |  Created by 
-                    <a href="https://vsb.cz" style="color: white;" title="Project">
+                    2023  |  Created by
+                    <a href="https://vsb.cz" title="Project">
                     PROJECT IAM0001 VŠB-TUO VIA</a>
                      | ZÁMEK VÍTKOVICE - originální prostory pro Vaše akce
                 </p>
             </div>
         </footer>
-
-        <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2574.3460643976528!2d18.269736276547736!3d49.81716063275957!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4713e35afb9d2ae5%3A0x910c4c20e7c721eb!2sV%C3%BDstavn%C3%AD%2080%2F99%2C%20703%2000%20Ostrava%203!5e0!3m2!1sru!2scz!4v1699339527446!5m2!1sru!2scz" width="730" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
     </body>
 </html>
